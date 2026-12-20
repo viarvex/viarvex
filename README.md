@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=viarvex&label=Profile%20views&color=ff5a3c&style=for-the-badge" alt="Profile views">
 </p>
 
 ### 🤝 Connect with me
