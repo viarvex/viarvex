@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Hey, I'm Sting. Student at University of Waterloo.">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com" alt="Profile views">
+</p>
+
 ### 🤝 Connect with me
 
 <p align="left">
@@ -12,3 +20,17 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,ts,python,bash,swift,rust,unreal,git,github,linux,cmake,docker,vscode&perline=7" alt="C++, C, TypeScript, Python, Bash, Swift, Rust, Unreal Engine 5, Git, GitHub, Linux, CMake, Docker and VS Code">
 </p>
+
+### 📊 My GitHub
+
+<p align="center">
+  <img src="assets/overview.svg" width="49%" alt="My GitHub stats">
+  <img src="assets/langs.svg" width="49%" alt="My public repos by main language">
+</p>
+
+### 🐍 My commits, as snake food
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake-light.svg" width="100%" alt="A snake eating my GitHub contribution graph">
+</picture>
