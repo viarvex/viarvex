@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![My Skills](https://skillicons.dev/icons?i=cpp,python,linux,docker,git,github,vscode&perline=7)](https://skillicons.dev)
+
 <!--
 **viarvex/viarvex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
