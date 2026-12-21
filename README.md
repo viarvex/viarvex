@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hey, I'm Sting. Student at University of Waterloo.">
+  <img src="assets/header.svg" width="100%" alt="But you can call me vex, short for viarvex">
 </p>
 
 <p align="center">
